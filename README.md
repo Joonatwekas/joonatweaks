@@ -1,6 +1,10 @@
 
 # ⚡ Joona Tweaks
+## 🚀 Download JoonaTweaks
 
+[![Download](https://img.shields.io/badge/DOWNLOAD-JOONATWEAKS%208.0.3-ff6600?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Joonatwekas/joonatweaks/releases/download/jt-v8.0.3/JoonaTweaks-8.0.3-Setup.exe)
+
+**Windows 10 & 11 • 64-bit • Automatic Updates**
 A modern, animated Windows tweaking tool. Clean, fast and reversible.
 
 ## Features
