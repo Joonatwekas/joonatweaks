@@ -2,7 +2,7 @@
 # ⚡ Joona Tweaks
 ## 🚀 Download JoonaTweaks
 
-[![Download JoonaTweaks](https://img.shields.io/badge/DOWNLOAD-JOONATWEAKS-ff6900?style=for-the-badge)](https://github.com/Joonatwekas/joonatweaks/releases/latest/download/JoonaTweaks-Customer.exe)
+[![Download JoonaTweaks](https://img.shields.io/badge/DOWNLOAD-JOONATWEAKS%208.0.5-ff6900?style=for-the-badge)](https://github.com/Joonatwekas/joonatweaks/releases/latest/download/JoonaTweaks-Setup.exe)
 
 **Windows 10 & 11 • 64-bit • Automatic Updates**
 A modern, animated Windows tweaking tool. Clean, fast and reversible.
